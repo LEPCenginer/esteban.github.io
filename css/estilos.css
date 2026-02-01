@@ -1,0 +1,21 @@
+*{
+    width: auto;
+    height: auto;
+}
+
+/* esta parte hace que con esta etiqueta podamos cambiar algo en la pagina en 
+general */
+html {
+  background-image: url("/images/backgroundVet.webp");
+
+} 
+
+h1{
+    margin: auto;
+    padding: auto;
+    text-align: center;
+    font-family: "BBH Sans Hegarty", sans-serif;
+    text-shadow: -3px -2px 3px yellow;
+    letter-spacing: 6px;
+}
+
